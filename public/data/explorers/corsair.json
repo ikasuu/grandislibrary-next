@@ -86,13 +86,16 @@
             }
         ],
         "buffInfo": {
-            "active": "<tt src={/class-icons/explorers/corsair/jolly-roger.png} tip={Jolly Roger (4th Job)} dur={[180s]}>",
-            "toggles": "<tt src={/class-icons/explorers/corsair/tempest-bombardment.png} tip={Tempest Bombardment (4th Job)}>",
-            "summons": "<tt src={/class-icons/explorers/corsair/scurvy-summons.png} tip={Scurvy Summons (2nd Job)} dur={[120s](45s cd)}> <tt src={/class-icons/explorers/corsair/siege-bomber.png} tip={Siege Bomber (3rd Job)} dur={[60s]}> <tt src={/class-icons/explorers/corsair/broadside.png} tip={Broadside (4th Job)} dur={[60s]}> <tt src={/class-icons/5th-job/pirates-banner.png} tip={Pirate's Banner (5th Job)} dur={[30s]}>",
-            "buffCd": "<tt src={/class-icons/common/roll-of-the-dice.png} tip={Roll of the Dice (3rd Job)} dur={[180s](60s cd / 30s cd if 1)}> <tt src={/class-icons/explorers/corsair/whalers-potion.png} tip={Whaler's Potion (Hyper Skill)} dur={[20s](60s cd)}> <tt src={/class-icons/explorers/pirate/epic-adventure.png} tip={Epic Adventure (Hyper Skill)} dur={[60s](120s cd)}> <tt src={/class-icons/5th-job/maple-world-goddess-blessing.png} tip={Maple World Goddess's Blessing (5th Job)} dur={[60s](120s cd)}> <tt src={/class-icons/5th-job/overdrive.png} tip={Overdrive (5th Job)} dur={[28s](60s cd)}> <tt src={/class-icons/common/heros-echo.png} tip={Hero's Echo (Beginner Skill)} dur={[2400s](300s cd)}>",
-            "binds": "<tt src={/class-icons/explorers/corsair/the-dreadnought.png} tip={The Dreadnought (6th Job)} dur={[10s](360s cd)}>",
-            "iFrame": "<tt src={/class-icons/explorers/corsair/target-lock.png} tip={Target Lock (5th Job)} dur={(30s cd)}> <tt src={/class-icons/explorers/corsair/nautilus-assault.png} tip={Nautilus Assault (5th Job)} dur={(120s cd)}> <tt src={/class-icons/explorers/corsair/the-dreadnought.png} tip={The Dreadnought (6th Job)} dur={(360s cd)}>",
-            "damageReduce": "<tt src={/class-icons/explorers/corsair/bullet-barrage.png} tip={Bullet Barrage (5th Job)} dur={[Up to 3s](-50% | 60s cd)}>"
+            "auto": "<bg src={/class-icons/explorers/corsair/jolly-roger.png} tip={Jolly Roger (4th Job)} val={180s}>",
+            "toggles": "<bg src={/class-icons/explorers/corsair/tempest-bombardment.png} tip={Tempest Bombardment (4th Job)} val={}>",
+            "summons": "<bg src={/class-icons/explorers/corsair/scurvy-summons.png} tip={Scurvy Summons (2nd Job)} val={120s} val={45s cd}> <bg src={/class-icons/explorers/corsair/siege-bomber.png} tip={Siege Bomber (3rd Job)} val={60s}> <bg src={/class-icons/explorers/corsair/broadside.png} tip={Broadside (4th Job)} val={60s}> <bg src={/class-icons/5th-job/pirates-banner.png} tip={Pirate's Banner (5th Job)} val={30s}>",
+            "debuffs": "<bg src={/class-icons/explorers/corsair/parrotargetting.png} tip={Parotargetting (4th Job)} val={Target Marker}>",
+            "mini": "<bg src={/class-icons/common/roll-of-the-dice.png} tip={Roll of the Dice (3rd Job)} val={180s} val={30s cd if 1}> <bg src={/class-icons/explorers/corsair/whalers-potion.png} tip={Whaler's Potion (Hyper Skill)} val={20s}> <bg src={/class-icons/5th-job/overdrive.png} tip={Overdrive (5th Job)} val={28s}>",
+            "full": "<bg src={/class-icons/explorers/pirate/epic-adventure.png} tip={Epic Adventure (Hyper Skill)} val={60s}> <bg src={/class-icons/5th-job/maple-world-goddess-blessing.png} tip={Maple World Goddess's Blessing (5th Job)} val={60s}>",
+            "etcCooldown": "<bg src={/class-icons/common/heros-echo.png} tip={Hero's Echo (Beginner Skill)} val={Hero's Echo}> <bg src={/class-icons/common/heros-will.png} tip={Hero's Will (4th Job)} val={Hero's Will}>",
+            "binds": "<bg src={/class-icons/explorers/corsair/the-dreadnought.png} tip={The Dreadnought (6th Job)} val={10s} val={Origin Skill}>",
+            "iFrame": "<bg src={/class-icons/explorers/corsair/target-lock.png} tip={Target Lock (5th Job)} val={30s cd}> <bg src={/class-icons/explorers/corsair/nautilus-assault.png} tip={Nautilus Assault (5th Job)} val={120s cd}> <bg src={/class-icons/explorers/corsair/the-dreadnought.png} tip={The Dreadnought (6th Job)} val={Origin Skill}> <bg src={/class-icons/explorers/corsair/firecracker-fusillade.png} tip={Firecracker Fusillade (6th Job)} val={Ascent Skill}>",
+            "damageReduce": "<bg src={/class-icons/explorers/corsair/bullet-barrage.png} tip={Bullet Barrage (5th Job)} val={Up to 3s, -50%} val={60s cd}>"
         },        
         "linkSkill": {
             "id":80002774,
