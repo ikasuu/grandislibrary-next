@@ -298,6 +298,8 @@ function ClassBuffs({content}) {
                 <tr><th><strong>Binds</strong>:</th><StatTableData>{formatSkillBadge(content.buffInfo.binds)}</StatTableData></tr>
                 <tr><th><strong>iFrames</strong>:</th><StatTableData>{formatSkillBadge(content.buffInfo.iFrame)}</StatTableData></tr>
                 {content.buffInfo.damageReduce ? <tr><th><strong>Damage Reduction (%Max HP)</strong>:</th><StatTableData>{formatSkillBadge(content.buffInfo.damageReduce)}</StatTableData></tr>:<></>}
+                {content.buffInfo.rightClickToggle ? <tr><th><strong>Right-Click Toggles</strong>:</th><StatTableData>{formatSkillBadge(content.buffInfo.rightClickToggle)}</StatTableData></tr>:<></>}
+
             </tbody>
             </Table>
         </BuffAndActivesWrapper>
