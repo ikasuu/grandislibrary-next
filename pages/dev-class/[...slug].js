@@ -9,7 +9,7 @@ import HeaderImage from '../../components/HeaderImage';
 import SkillTab from '../../components/class-overview/SkillTab';
 
 //EDIT THIS
-import dev from '../../public/data/shine/erel-light.json';
+import dev from '../../public/data/other/zero.json';
 
 function ClassOverview({post, slug}) {
     const [data, setData] = useState(post);

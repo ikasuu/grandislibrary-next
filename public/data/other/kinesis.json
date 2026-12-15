@@ -88,13 +88,16 @@
             }
         ],
         "buffInfo": {
-            "active": "<tt src={/class-icons/other/kinesis/esp-booster.png} tip={ESP Booster (1st Job)} dur={[180s]}>",
-            "toggles": "<tt src={/class-icons/5th-job/mana-overload.png} tip={Mana Overload (5th Job)}>(30s cd)",
-            "summons": "<tt src={/class-icons/5th-job/afterimage-of-the-otherworld.png} tip={Afterimage of the Otherworld (5th Job)} dur={[50s](60s cd)}>",
-            "buffCd": "<tt src={/class-icons/other/kinesis/breakthrough.png} tip={Breakthrough (4th Job)} dur={[30s](120s cd)}> <tt src={/class-icons/other/kinesis/mental-overdrive.png} tip={Mental Overdrive (Hyper Skill)} dur={[60s](120s cd)}> <tt src={/class-icons/5th-job/otherworld-goddess-blessing.png} tip={Otherworld Goddess's Blessing (5th Job)} dur={[40s](120s cd)}> <tt src={/class-icons/common/heros-echo.png} tip={Hero's Echo (Beginner Skill)} dur={[2400s](300s cd)}>",
-            "binds": "<tt src={/class-icons/other/kinesis/mental-shock.png} tip={Mental Shock (Hyper Skill)} dur={[10s](120s cd)}> <tt src={/class-icons/other/kinesis/from-another-realm.png} tip={From Another Realm (6th Job)} dur={[10s](360s cd)}>",
-            "iFrame": "<tt src={/class-icons/other/kinesis/mental-tempest.png} tip={Mental Tempest (Hyper Skill)} dur={[10s](120s cd)}> <tt src={/class-icons/5th-job/ethereal-form.png} tip={Ethereal Form (5th Job)} dur={[3s](60s cd)}> <tt src={/class-icons/other/kinesis/from-another-realm.png} tip={From Another Realm (6th Job)} dur={(360s cd)}> <tt src={/class-icons/other/kinesis/fractal-horizon.png} tip={Fractal Horizon (6th Job)} dur={(3 Uses Per Boss / 240s cd)}>",
-            "damageReduce": "<tt src={/class-icons/5th-job/otherworld-goddess-blessing.png} tip={Otherworld Goddess's Blessing (5th Job)} dur={[40s, triggers once](-75% | 120s cd)}>"
+            "auto": "<bg src={/class-icons/other/kinesis/esp-booster.png} tip={ESP Booster (1st Job)} val={180s}>",
+            "toggles": "<bg src={/class-icons/5th-job/mana-overload.png} tip={Mana Overload (5th Job)} val={}>",
+            "summons": "<bg src={/class-icons/5th-job/afterimage-of-the-otherworld.png} tip={Afterimage of the Otherworld (5th Job)} val={50s} val={60s cd}>",
+            "debuffs": "<bg src={/class-icons/other/kinesis/psychic-smash.png} tip={Psychic Smash (4th Job)} val={60s}>",
+            "mini": "",
+            "full": "<bg src={/class-icons/other/kinesis/breakthrough.png} tip={Breakthrough (4th Job)} val={30s}> <bg src={/class-icons/other/kinesis/mental-overdrive.png} tip={Mental Overdrive (Hyper Skill)} val={60s}> <bg src={/class-icons/5th-job/otherworld-goddess-blessing.png} tip={Otherworld Goddess's Blessing (5th Job)} val={40s}>",
+            "etcCooldown": "<bg src={/class-icons/common/heros-echo.png} tip={Hero's Echo (Beginner Skill)} val={Hero's Echo}> <bg src={/class-icons/other/kinesis/clear-mind.png} tip={Clear Mind (4th Job)} val={Hero's Will}>",
+            "binds": "<bg src={/class-icons/other/kinesis/mental-shock.png} tip={Mental Shock (Hyper Skill)} val={10s} val={Class Bind}> <bg src={/class-icons/other/kinesis/from-another-realm.png} tip={From Another Realm (6th Job)} val={10s} val={Origin Skill}>",
+            "iFrame": "<bg src={/class-icons/other/kinesis/mental-tempest.png} tip={Mental Tempest (Hyper Skill)} val={10s} val={120s cd}> <bg src={/class-icons/5th-job/ethereal-form.png} tip={Ethereal Form (5th Job)} val={3s} val={60s cd)}> <bg src={/class-icons/other/kinesis/from-another-realm.png} tip={From Another Realm (6th Job)} val={Origin Skill}> <bg src={/class-icons/other/kinesis/fractal-horizon.png} tip={Fractal Horizon (6th Job)} val={Ascent Skill}>",
+            "damageReduce": "<bg src={/class-icons/5th-job/otherworld-goddess-blessing.png} tip={Otherworld Goddess's Blessing (5th Job)} val={40s (triggers once), -75%} val={120s cd}>"
         },        
         "linkSkill": {
             "id": 80000188,
