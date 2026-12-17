@@ -85,7 +85,7 @@
         "buffInfo": {
             "auto": "<bg src={/class-icons/flora/adele/weave-infusion.png} tip={Weave Infusion (2nd Job)} val={200s}>",
             "summons": "<bg src={/class-icons/flora/adele/hunting-decree.png} tip={Hunting Decree (3rd Job)} val={40s}> <bg src={/class-icons/flora/adele/reign-of-destruction.png} tip={Reign of Destruction (3rd Job)} val={7s} val={30s cd}> <bg src={/class-icons/flora/adele/infinity-blade.png} tip={Infinity Blade (5th Job)} val={20s} val={120s cd}> <bg src={/class-icons/flora/adele/storm.png} tip={Storm (5th Job)} val={14s} val={60s cd}>",
-            "debuffs": "<bg src={http://localhost:3000/class-icons/flora/adele/grave-proclamation.png} tip={Grave Proclamation (4th Job)} val={}>",
+            "debuffs": "<bg src={/class-icons/flora/adele/grave-proclamation.png} tip={Grave Proclamation (4th Job)} val={}>",
             "mini": "",
             "full": "<bg src={/class-icons/flora/adele/divine-wrath.png} tip={Divine Wrath (Hyper Skill)} val={60s}> <bg src={/class-icons/flora/adele/legacy-restoration.png} tip={Legacy Restoration (5th Job)} val={20s}> <bg src={/class-icons/5th-job/weapon-aura.png} tip={Weapon Aura (5th Job)} val={130s}> <bg src={/class-icons/5th-job/grandis-goddess-blessing.png} tip={Grandis Goddess's Blessing (5th Job)} val={40s}> <bg src={/class-icons/5th-job/conversion-overdrive.png} tip={Conversion Overdrive (5th Job)} val={60s}> <bg src={/class-icons/5th-job/impenetrable-skin.png} tip={Impenetrable Skin (5th Job)} val={18s}>",
             "etcCooldown": "<bg src={/class-icons/flora/adele/exclusive-spell.png} tip={Exclusive Spell (Beginner Skill)} val={Hero's Echo}> <bg src={/class-icons/flora/adele/floran-heros-will.png} tip={Floran Hero's Will (4th Job)} val={Hero's Will}>",

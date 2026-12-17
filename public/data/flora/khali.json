@@ -82,7 +82,7 @@
             "auto": "<bg src={/class-icons/flora/khali/chakram-booster.png} tip={Chakram Booster (2nd Job)} val={200s}>",
             "toggles": "<bg src={/class-icons/flora/khali/void-enhance.png} tip={Void Enhance (3rd Job)} val={}> <bg src={/class-icons/flora/khali/summon-chakri.png} tip={Summon Chakri (3rd Job)} val={}>",
             "summons": "<bg src={/class-icons/flora/khali/death-blossom.png} tip={Death Blossom (Hyper Skill)} val={30s} val={60s cd}> <bg src={/class-icons/flora/khali/hex-pandemonium.png} tip={Hex: Pandemonium (5th Job)} val={3s} val={30s cd}>",
-            "other": "<bg src={http://localhost:3000/class-icons/flora/khali/phase-rush.png} tip={Phase Rush (1st Job)} val={Dash} val={Mode Select}>",
+            "other": "<bg src={/class-icons/flora/khali/phase-rush.png} tip={Phase Rush (1st Job)} val={Dash} val={Mode Select}>",
             "mini": "<bg src={/class-icons/5th-job/last-resort.png} tip={Last Resort (5th Job)} val={30s}>",
             "full": "<bg src={/class-icons/flora/khali/oblivion.png} tip={Oblivion (Hyper Skill)} val={30s}> <bg src={/class-icons/flora/khali/divine-wrath.png} tip={Divine Wrath (Hyper Skill)} val={60s}> <bg src={/class-icons/flora/khali/resonate-ultimatum.png} tip={Resonate: Ultimatum (5th Job)} val={30s}> <bg src={/class-icons/5th-job/grandis-goddess-blessing.png} tip={Grandis Goddess's Blessing (5th Job)} val={40s}> <bg src={/class-icons/5th-job/conversion-overdrive.png} tip={Conversion Overdrive (5th Job)} val={60s}>",
             "etcCooldown": "<bg src={/class-icons/flora/khali/exclusive-spell.png} tip={Exclusive Spell (Beginner Skill)} val={Hero's Echo}> <bg src={/class-icons/flora/khali/floran-heros-will.png} tip={Floran Hero's Will} val={Hero's Will}>",

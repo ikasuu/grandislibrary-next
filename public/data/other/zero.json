@@ -85,7 +85,7 @@
         "buffInfo": {
             "auto": "None",
             "summons": "<bg src={/class-icons/other/zero/time-distortion.png} tip={Time Distortion (Transcendent, Lv. 110)} val={30s} val={240s cd}> <bg src={/class-icons/other/zero/shadow-flash-alpha.png} tip={Shadow Flash (5th Job)} src={/class-icons/other/zero/shadow-flash-beta.png} tip={Shadow Flash (5th Job)} val={40s} val={40s cd}>",
-            "other": "<bg src={http://localhost:3000/class-icons/other/zero/rewind.png} tip={Rewind (Transcendent, Lv. 140)} val={Revive} val={1800s cd on revive}>",
+            "other": "<bg src={/class-icons/other/zero/rewind.png} tip={Rewind (Transcendent, Lv. 140)} val={Revive} val={1800s cd on revive}>",
             "mini": "",
             "full": "<bg src={/class-icons/other/zero/time-holding.png} tip={Time Holding (Transcendent, Lv. 120)} val={60s}> <bg src={/class-icons/5th-job/transcendent-rhinnes-prayer.png} tip={Transcendent Rhinne's Prayer (5th Job)} val={45s}> <bg src={/class-icons/5th-job/transcendent.png} tip={Transcendent (5th Job)} val={20s/30s/60s}> <bg src={/class-icons/5th-job/weapon-aura.png} tip={Weapon Aura (5th Job)} val={130s}> <bg src={/class-icons/5th-job/impenetrable-skin.png} tip={Impenetrable Skin (5th Job)} val={18s}>",
             "etcCooldown": "<bg src={/class-icons/other/zero/focused-time.png} tip={Focused Time (Transcendent, Lv. 200)} val={Hero's Echo}> <bg src={/class-icons/other/zero/the-transcendents-will.png} tip={The Transcendents' Will (Transcendent, Lv. 140)} val={Hero's Will}>",

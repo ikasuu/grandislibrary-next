@@ -81,7 +81,7 @@
         "buffInfo": {
             "auto": "None",
             "summons": "<bg src={/class-icons/cygnus-knights/dawn-warrior/cosmic-shower.png} tip={Cosmic Shower (3rd Job)} val={60s}> <bg src={/class-icons/cygnus-knights/dawn-warrior/cosmos.png} tip={Cosmos (5th Job)} val={[15s](60s cd)}> <bg src={/class-icons/cygnus-knights/dawn-warrior/soul-eclipse.png} tip={Soul Eclipse (5th Job)} val={20s} val={120s cd}> <bg src={/class-icons/5th-job/phalanx-charge.png} tip={Phalanx Charge (5th Job)} val={15s / 140 Attacks} val={60s cd}>",
-            "debuffs": "<bg src={http://localhost:3000/class-icons/cygnus-knights/dawn-warrior/true-sight.png} tip={True Sight (3rd Job)} val={}>",
+            "debuffs": "<bg src={/class-icons/cygnus-knights/dawn-warrior/true-sight.png} tip={True Sight (3rd Job)} val={}>",
             "mini": "",
             "full": "<bg src={/class-icons/cygnus-knights/dawn-warrior/cosmic-forge.png} tip={Cosmic Forge (Hyper Skill)} val={30s}> <bg src={/class-icons/cygnus-knights/dawn-warrior/glory-of-the-guardians.png} tip={Glory of the Guardians (Hyper Skill)} val={60s}> <bg src={/class-icons/cygnus-knights/dawn-warrior/rift-of-damnation.png} tip={Rift of Damnation (5th Job)} val={30s}> <bg src={/class-icons/5th-job/weapon-aura.png} tip={Weapon Aura (5th Job)} val={130s}> <bg src={/class-icons/5th-job/empress-cygnuss-blessing.png} tip={Empress Cygnus's Blessing (5th Job)} val={45s}> <bg src={/class-icons/5th-job/impenetrable-skin.png} tip={Impenetrable Skin (5th Job)} val={18s}>",
             "etcCooldown": "<bg src={/class-icons/common/heros-echo.png} tip={Hero's Echo (Beginner Skill)} val={Hero's Echo}> <bg src={/class-icons/cygnus-knights/cygnus-knights-will.png} tip={Cygnus Knight's Will (4th Job)} val={Hero's Will}>",
