@@ -1,4 +1,4 @@
-# Mediavine Ads.txt v20261209
+# Mediavine Ads.txt v20261218
 managerdomain=mediavine.com
 contact=sales@mediavine.com
 ownerdomain=grandislibrary.com
@@ -52,8 +52,10 @@ themediagrid.com, ICAFX4, DIRECT, 35d5010d7789b49d
 improvedigital.com, 2968, RESELLER
 conversantmedia.com, 41025, DIRECT, 03113cd04947736d
 smartadserver.com, 3860, DIRECT, 060d053dcf45cbf3
+smartadserver.com, 3860-OB, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 47b99924, DIRECT, d53b998a7bd4ecd2
 sharethrough.com, 3860, DIRECT, 060d053dcf45cbf3
+sharethrough.com, 3860-OB, RESELLER, 060d053dcf45cbf3
 nativo.com, 5705, DIRECT, 59521ca7cc5e9fee
 nativo.com, 6153, DIRECT, 59521ca7cc5e9fee
 nativo.com, 6078, RESELLER, 59521ca7cc5e9fee
@@ -148,6 +150,7 @@ richaudience.com, YTvahfGsWE, DIRECT
 pubmatic.com, 81564, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 13510, RESELLER
 adform.com, 1942, RESELLER
+ogury.com, 35ad0a91-5b72-471b-8566-80937a96c809, DIRECT
 
 
 
